@@ -5,7 +5,7 @@
 | `serial.py` | Versão serial  |
 | `paralelo.py` | Versão paralela com mpi4py |
 | `benchmark.py` | Roda tudo e gera `resultados.csv` e `grafico.png` |
-| `relatorio.docx` | Relatório |
+| `relatorio.pdf` | Relatório |
 
 ## Instalar
 
