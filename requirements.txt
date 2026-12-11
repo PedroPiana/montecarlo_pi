@@ -1,0 +1,3 @@
+mpi4py
+matplotlib
+impi-rt; sys_platform == "win32"
